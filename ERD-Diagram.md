@@ -1,1 +1,1 @@
-![ERD](https://github.com/ohoktnt/Quiz-app/blob/master/misc/ERD/quizzapp.png)
+![ERD](https://github.com/ohoktnt/Quiz-app/blob/master/misc/ERD/quizapp.png)
