@@ -1,5 +1,3 @@
-# Meeting Minutes
-
 #### **Date**: 
 Fri, 08 Jan 2020
 #### **Time**:
