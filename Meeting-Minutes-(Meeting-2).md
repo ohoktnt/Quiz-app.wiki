@@ -40,7 +40,7 @@ Agreed that as a first step the back-end work including databases will be divide
 | Item                                   | Person Responsible  | Deadline  |
 | ---------------------------------------|:-------------------:| ---------:|
 | Create server module and quizzes route | Rafic El Kouche     | 11-Jan-20 |
-| Create the users route                 | Tammy Tran          | 09-Jan-20 |
+| Create the users route                 | Tammy Tran          | 11-Jan-20 |
 | write the database helper functions    | Wilkie Wong         | 11-Jan-20 |
 | seed the database                      | Wilkie Wong         | 12-Jan-20 |
 
