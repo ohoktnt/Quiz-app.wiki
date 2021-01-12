@@ -1,5 +1,5 @@
 #### **Date**: 
-Fri, 08 Jan 2020
+Fri, 08 Jan 2021
 #### **Time**:
 11:30 hrs
 #### **Location**:
@@ -42,9 +42,9 @@ Project planning
 ### **Action Items**:
 | Item                                 | Person Responsible | Deadline  |
 | -------------------------------------|:------------------:| ---------:|
-| Upload meeting minutes               | Rafic El Kouche    | 09-Jan-20 |
-| Upload the ERD and Wireframe diagrams| Rafic El Kouche    | 09-Jan-20 |
-| Update planning.md                   | Tammy Tran         | 09-Jan-20 |
+| Upload meeting minutes               | Rafic El Kouche    | 09-Jan-21 |
+| Upload the ERD and Wireframe diagrams| Rafic El Kouche    | 09-Jan-21 |
+| Update planning.md                   | Tammy Tran         | 09-Jan-21 |
 
 ___
 ## Next Meeting
