@@ -1,5 +1,5 @@
 #### **Date**: 
-Sat, 09 Jan 2020
+Sat, 09 Jan 2021
 #### **Time**:
 13:00 hrs
 #### **Location**:
@@ -39,10 +39,10 @@ Agreed that as a first step the back-end work including databases will be divide
 ### **Action Items**:
 | Item                                   | Person Responsible  | Deadline  |
 | ---------------------------------------|:-------------------:| ---------:|
-| Create server module and quizzes route | Rafic El Kouche     | 11-Jan-20 |
-| Create the users route                 | Tammy Tran          | 11-Jan-20 |
-| write the database helper functions    | Wilkie Wong         | 11-Jan-20 |
-| seed the database                      | Wilkie Wong         | 12-Jan-20 |
+| Create server module and quizzes route | Rafic El Kouche     | 11-Jan-21 |
+| Create the users route                 | Tammy Tran          | 11-Jan-21 |
+| write the database helper functions    | Wilkie Wong         | 11-Jan-21 |
+| seed the database                      | Wilkie Wong         | 12-Jan-21 |
 
 ___
 ## Next Meeting
